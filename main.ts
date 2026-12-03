@@ -5,7 +5,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const PREDICTION =
-  "February 30, 2027: the calendar finally adds the day we kept postponing everything to, and every meeting ever moved to 'some other day' happens at once.";
+  "February 30, 2027: the calendar finally adds 'some other day,' and every meeting we ever pushed to it happens at once.";
 
 const MAX_CHARS = 200;
 
